@@ -1,0 +1,45 @@
+FoodCast AI - Project Structure
+Student: Muhammad Talha (BC190402519)
+Group ID: F25PROJECT56A9E | CS619 | Fall 2025
+
+📁 FoodCastAI/
+│
+├── 🐍 app.py                          # Main Streamlit application
+├── 📦 requirements.txt                # Python dependencies
+├── 📖 README.md                       # Setup & run instructions
+├── 📁 PROJECT_STRUCTURE.txt           # This file
+│
+├── 📄 Final_Report.docx               # Complete project report
+├── 📊 Final_Presentation.pptx         # Defense presentation
+│
+├── 📁 datasets/                       #  data files
+│   ├── customer_data_sample.csv
+│   ├── food_sales_sample.csv
+│   └── readme.txt
+│
+└── 🗄️ foodcast.db                     # SQLite database (auto-created)
+
+QUICK RUN COMMANDS
+
+1. pip install -r requirements.txt
+2. streamlit run app.py
+3. Login: admin / admin123
+
+
+FEATURES 
+
+✅ Data Collection (CSV upload, manual entry, sample data)
+✅ Data Pre-processing (cleaning, grouping, feature engineering)
+✅ Prediction (4 models: Linear, ARIMA, XGBoost, LSTM)
+✅ Visualization (line, bar, pie, heatmap charts)
+✅ Reports (CSV download)
+✅ Inventory Planning (raw material calculation + alerts)
+✅ User Management (Admin/Manager/Staff roles)
+✅ Model Retraining (button to retrain with new data)
+
+TECHNOLOGY STACK
+
+Streamlit | Python | SQLite | Pandas | Plotly | Scikit-learn | XGBoost
+
+
+END
